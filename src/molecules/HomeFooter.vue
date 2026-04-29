@@ -25,34 +25,33 @@
   
 .homefooter-grid-container {
       display: grid;
-      grid-template-columns: 450px 500px;
+      grid-template-columns: 1fr 1.2fr;
       border: 1px solid gray;
-      padding: 5px;
-      margin-left: 12px;
+      padding: 0.5vw;
+      margin-left: 0.5vw;
     }
   
 .homefooter-grid-text1 {
       text-align: left;
       color: darkblue;
-      font-size: 20px;
+      font-size: 1.5vw;
       font-weight: bold;
-      line-height: 10px;
+      line-height: 1.5vw;
       justify-content: top left;
-      padding: 2px;
-      margin-top: 2px;
-      margin-left: 150px;
+      margin-top: 0.1vw;
+      margin-left: 7vw;
     }
 
 .homefooter-grid-text2 {
       text-align: left;
       color: darkblue;
-      font-size: 20px;
+      font-size: 1.5vw;
       font-weight: bold;
-      line-height: 5px;
+      line-height: 0.5vw;
       justify-content: top left;
-      padding: 2px;
-      margin-top: 2px;
-      margin-left: 100px;
+      padding: 1vw;
+      margin-top: 0.1vw;
+      margin-left: 7vw;
     }
    
 </style>

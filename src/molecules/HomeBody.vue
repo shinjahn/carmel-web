@@ -2,8 +2,13 @@
   <div class="homebody-grid-container">
     <div class="homebody-image1">  
       <div class="homebody-overlay-text1">
-        <h4>Our Mission</h4>
-        <p>Carmel Fellowship is a church community of believers whose purpose is to worship the living God who sent Jesus Christ to save us and to have fellowship with us, and to share the gospel from our neighborhoods to the ends of the earth.</p>
+        <div class="belief-title">
+          <p>Our Mission</p>
+        </div>
+
+        <div class="mission-text">
+          <p>Carmel Fellowship is a church community of believers whose purpose is to worship the living God who sent Jesus Christ to save us and to have fellowship with us, and to share the gospel from our neighborhoods to the ends of the earth.</p>
+        </div>
       </div>
     </div>
 
@@ -48,19 +53,19 @@
   
 .homebody-grid-container {
   display: grid;
-  grid-template-columns: 300px 713px;
-  padding: 5px;
+  grid-template-columns: 1fr 2fr;
+
 }
 
 .homebody-image1 {
   background-image: url('../assets/sky.jpg');
   background-size: cover; 
   background-position: center; 
-  min-height: 600px; 
+  min-height: 50vw; 
   display: flex;
-  margin-bottom: 20px;
-  margin-top: 5px;
-  margin-left: 5px;
+  margin-bottom: 1vw;
+  margin-top: 0.5vw;
+  margin-left: 0.5vw;
   justify-content: center;
 }
 
@@ -68,24 +73,24 @@
   text-align: left;
   color: darkblue;
   font-style: italic;
-  font-size: 20px;
-  line-height: 20px;
+  font-size: 1.5vw;
+  line-height: 2vw;
   justify-content: top left;
-  padding: 5px;
-  margin-top: 5px;
-  margin-left: 15px;
-  margin-right: 10px;
+  padding: 1vw;
+  margin-top: 1vw;
+  margin-left: 1.5vw;
+  margin-right: 1vw;
 }
 
 .homebody-image2 {
   background-image: url('../assets/sky.jpg');
   background-size: cover; 
   background-position: center; 
-  min-height: 600px; 
+  min-height: 50vw; 
   display: flex;
-  margin-bottom: 20px;
-  margin-top: 5px;
-  margin-left: 5px;
+  margin-bottom: 1vw;
+  margin-top: 0.5vw;
+  margin-left: 0.5vw;
   justify-content: center;
 }
 
@@ -93,13 +98,13 @@
   text-align: left;
   color: darkblue;
   font-style: italic;
-  font-size: 20px;
-  line-height: 20px;
+  font-size: 1.5vw;
+  line-height: 2vw;
   justify-content: top left;
-  padding: 5px;
-  margin-top: 5px;
-  margin-left: 10px;
-  margin-right: 10px;
+  padding: 1vw;
+  margin-top: 1vw;
+  margin-left: 1.5vw;
+  margin-right: 1vw;
 }
 
 .belief-title {
@@ -107,22 +112,21 @@
   font-style: italic;
   font-weight: bold;
   color: darkblue;
-  font-size: 20px;
-  line-height: 20px;
+  font-size: 2vw;
+  line-height: 2vw;
   justify-content: top left;
-  margin-left: 0px;
-  margin-right: 10px;
-  margin-bottom: 30px;
+  margin-right: 3vw;
+  margin-bottom: 2vw;
 }
 
-.belief-text {
+.mission-text {
   text-align: left;
   color: darkblue;
   font-style: italic;
-  font-size: 20px;
-  line-height: 20px;
+  font-size: 1.5vw;
+  line-height: 2vw;
   justify-content: left;
-  margin-left: 10px;
-  margin-right: 10px;
+  margin-left: 0.4vw;
+  margin-right: 2vw;
 }
 </style>
