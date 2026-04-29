@@ -18,13 +18,13 @@
     background-image: url('../assets/cross.webp');
     background-size: cover; 
     background-position: center;
-    min-height: 300px; 
+    min-height: 60%; 
     display: flex;
     align-items: center;
-    padding: 10px;
+    padding: 1vw;
     justify-content: center;
-    margin-bottom: 10px;
-    margin-left: 10px;
+    margin-bottom: 0.5vw;
+    margin-left: 0.3vw;
   }
 
   .headertext-overlay {
@@ -32,11 +32,11 @@
   color: blue;
   font-family: calligraphy;
   font-style: italic;
-  font-size: 30px;
-  line-height: 40px;
+  font-size: 2.5vw;
+  line-height: 3vw;
   text-align: center;
-  margin-top: 20px;
-  margin-bottom: 10px;
+  margin-top: 4vw;
+  margin-bottom: 1vw;
   }
 
   </style>
